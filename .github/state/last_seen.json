@@ -25,7 +25,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "cbe9b24c4b0b50cbc1b49307be622189fc2ed1f4",
-  "build:pley-media-server/pley@master": "f99200d416a4a54cf261be37cceddf4bb4e4addb",
+  "build:pley-media-server/pley@master": "2a0e0c77c371e0df82a8f8d58f98661e12c3c86b",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -52,7 +52,7 @@
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.17",
   "release:Megatro-nn/megatron-tizen-tv": "v1.0.4",
-  "release:MrHumanRebel/airtizen": "v2.5.4",
+  "release:MrHumanRebel/airtizen": "v2.5.10",
   "release:MrPhaze62/moonlight-chrome-tizen-no-gamemode": "samsung_wasm-21031261929",
   "release:MrSimmo/sonance3": "v3.15",
   "release:Nur-allhi/en-tvplayer": "v3.2.0",
@@ -83,11 +83,11 @@
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
   "release:Viren070/AIOStreams": "smart-tv-v0.17.1",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.9.275",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.9.278",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
-  "release:cash94/MonoServer": "v2.0.17",
+  "release:cash94/MonoServer": "v2.0.18",
   "release:cash94/TorrStream-Tizen": "v1.2.0",
   "release:christopherklint97/streamvault": "v0.1.0",
   "release:cloke-tech/Lumen-TV": "v1.17.1",
@@ -333,5 +333,5 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:iqui27/nuvio-native-legacy": "community-57"
+  "stale:release:iqui27/nuvio-native-legacy": "community-58"
 }
