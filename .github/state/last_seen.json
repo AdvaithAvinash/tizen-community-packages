@@ -6,7 +6,7 @@
   "build:Gonqas/baobab@main": "6ee8491cb332d45772451eb8d7aa036f92b1c32e",
   "build:HelgeSverre/devnull-tv@main": "8bc5f09fc5cb5f5e315bed77ff4ee78881fd6cc0",
   "build:NelsonEU/arn0-tv@main": "b35c292e5bc63648cb8fef576bf5eacd9ea488d1",
-  "build:Pablitorox/AmorecoFlix@master": "e6212b35df62414067626cb2419576ad266c6e5b",
+  "build:Pablitorox/AmorecoFlix@master": "a5551e068a6a595147ce99ad378f112eb7577466",
   "build:aleksilassila/reiverr@master": "5923207efa3a537f1c9b6eec6364ad884ce1d06e",
   "build:anandhuremanan/samsung-tizen-clock-app@main": "1b9ad6fa9000c477039367f6dac6bdac7b7f3f6f",
   "build:andrearicci93/vetro@main": "930a54ba77ad90c47c8d24b55149dc0c74630d89",
@@ -25,7 +25,7 @@
   "build:lvndry/tv-dashboard@main": "d2b0c479ca5c4b30f33b67e9ef602d92c2ce3be2",
   "build:matifDreamIt/IPTV-Tizen-TV@main": "d8eb66b9874d54a225cf584824544925e7dd521f",
   "build:natureglass/haven-tizen-ha@main": "cbe9b24c4b0b50cbc1b49307be622189fc2ed1f4",
-  "build:pley-media-server/pley@master": "2a0e0c77c371e0df82a8f8d58f98661e12c3c86b",
+  "build:pley-media-server/pley@master": "7c3291ac2e528de450f1a0ab4f1bb058f7d84f24",
   "build:pvk689/snake-game-tizen@master": "62ccffcf53fd72d482bd943c865cd55e8dbf6c54",
   "build:raykholo/tubearchivist-tv@main": "3cb035faf4d9e630761cee288513929fb993af41",
   "build:rfaile313/samsucks@main": "6b00e926e163a3154dd1993a26b47482d61ebf40",
@@ -47,7 +47,7 @@
   "release:JJrexWang/FnTV-for-Tizen": "v1.6.0",
   "release:Kepler75/StremioK": "v2.5.0",
   "release:Knikt/APL-Launcher-for-TizenOS": "v1.4.3",
-  "release:Knikt/APL-TV-for-TizenOS": "v2.5.9",
+  "release:Knikt/APL-TV-for-TizenOS": "v3.0.1",
   "release:LeiYi1196/bili-tv-tizen": "v0.4.8",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.17",
@@ -82,7 +82,7 @@
   "release:TAGISWILD/beam-tv": "v1.0.1",
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
-  "release:Viren070/AIOStreams": "smart-tv-v0.17.1",
+  "release:Viren070/AIOStreams": "smart-tv-v0.17.2",
   "release:abdok30303-coder/apl-plus-musalla": "v8.9.305",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
@@ -333,5 +333,5 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:iqui27/nuvio-native-legacy": "community-63"
+  "stale:release:iqui27/nuvio-native-legacy": "community-64"
 }
