@@ -40,14 +40,14 @@
   "release:Apps2Samsung/ReolinkViewer": "v1.2.0",
   "release:Apps2Samsung/TV-Store": "v0.3.56",
   "release:AquaPlayIPTV/aquaplay-samsung": "v1.0.59",
-  "release:Artic0din/Auger-Tizen": "v1.9.1",
+  "release:Artic0din/Auger-Tizen": "v1.9.3",
   "release:Dysprohol/duobeam": "v0.8.9",
   "release:Edsol/go2rtc-tizen": "v0.1.0",
   "release:IIyn/omegatube": "v1.8.0",
   "release:JJrexWang/FnTV-for-Tizen": "v1.6.0",
   "release:Kepler75/StremioK": "v2.5.0",
   "release:Knikt/APL-Launcher-for-TizenOS": "v1.4.3",
-  "release:Knikt/APL-TV-for-TizenOS": "v3.3.2",
+  "release:Knikt/APL-TV-for-TizenOS": "v3.4.0",
   "release:LeiYi1196/bili-tv-tizen": "v0.5.3",
   "release:Licaa21/Smart-TV": "fork-v2.2.4",
   "release:MaCHeaMaRoBi/JellyLean": "v1.0.17",
@@ -83,7 +83,7 @@
   "release:Trent407/chiaki-tizen": "v0.2.0",
   "release:UbivisMedia/SO-Regelvideo-SamsungTizenTVApp": "v1.3.0",
   "release:Viren070/AIOStreams": "smart-tv-v0.17.2",
-  "release:abdok30303-coder/apl-plus-musalla": "v8.9.354",
+  "release:abdok30303-coder/apl-plus-musalla": "v8.9.360",
   "release:andremaiqui/Tizen-YouTube-Andre-Maiqui": "v1.6.4",
   "release:brightcraft/moonlight-tizen": "v2.0.0",
   "release:burkben/Overscan": "v1.2.10",
@@ -333,5 +333,5 @@
   "config:direct:jhassan8/crunchyroll-tizen": "08f3c26dbcdb89ba",
   "config:direct:prog4food/ottplay-foss-thin-clients": "1e753ee77ddc6551",
   "config:direct:yadPe/PlayerAVPlay": "636885ffc75ddb59",
-  "stale:release:iqui27/nuvio-native-legacy": "community-67"
+  "stale:release:iqui27/nuvio-native-legacy": "community-68"
 }
